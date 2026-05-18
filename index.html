@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>Esneider Córdoba · Desarrollador Full Stack</title>
+    <!-- Google Fonts & CSS principal -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="pdfContainer"
+      style="position: absolute; left: -9999px; top: 0"
+    ></div>
+    <div class="cursor-glow"></div>
+    <div class="cv-container">
+      <div class="accent-bar"></div>
+
+      <!-- HEADER / HERO -->
+      <header class="hero-section">
+        <div class="hero-avatar">
+          <div class="avatar-wrapper">
+            <img
+              src="images/Cv_Esneider.jpeg"
+              alt="Esneider Córdoba - Perfil profesional"
+            />
+            <div class="avatar-status"></div>
+          </div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="live-badge" id="downloadCvBtn" style="cursor: pointer"
+              >● Disponible para oportunidades</span
+            >
+          </div>
+          <h1>Esneider <span class="highlight">Córdoba</span></h1>
+          <div class="hero-role">
+            <span class="role-text">Full Stack Developer · .NET & Angular</span>
+          </div>
+          <div class="hero-description">
+            <p>
+              Construyo soluciones escalables con arquitectura limpia, pasión
+              por el código bien diseñado y mejora continua. Experiencia en
+              entornos empresariales, soporte técnico y desarrollo full stack.
+            </p>
+          </div>
+          <div class="hero-contact-row">
+            <div class="contact-chip"><span>📍</span> Medellín, Colombia</div>
+            <div class="contact-chip"><span>📧</span> eacordobam@gmail.com</div>
+            <div class="contact-chip"><span>📱</span> (+57) 314 840 1634</div>
+            <div class="contact-chip"><span>📱</span> (+57) 300 667 7489</div>
+            <div class="contact-chip">
+              <span>🔗</span> linkedin.com/in/eacordobam
+            </div>
+            <div class="contact-chip"><span>💻</span> github.com/Esneidr</div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="code-icon-wrapper">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M8 7L3 12L8 17M16 7L21 12L16 17M14 3L10 21"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <div class="grid-main">
+        <!-- LADO IZQUIERDO -->
+        <aside class="panel-left">
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">▸</span>
+              <h3>Competencias técnicas</h3>
+            </div>
+            <div class="skill-stack">
+              <div class="skill-category">
+                <div class="cat-title">Backend & Arquitectura</div>
+                <div class="skill-items">
+                  <span class="skill-badge">C# / .NET Core</span>
+                  <span class="skill-badge">Spring Boot</span>
+                  <span class="skill-badge">API REST</span>
+                  <span class="skill-badge">DDD</span>
+                  <span class="skill-badge">Arquitectura Hexagonal</span>
+                </div>
+              </div>
+              <div class="skill-category">
+                <div class="cat-title">Frontend & UX</div>
+                <div class="skill-items">
+                  <span class="skill-badge">Angular</span>
+                  <span class="skill-badge">TypeScript</span>
+                  <span class="skill-badge">HTML5/CSS3</span>
+                </div>
+              </div>
+              <div class="skill-category">
+                <div class="cat-title">Bases de datos & Cloud</div>
+                <div class="skill-items">
+                  <span class="skill-badge">SQL Server</span>
+                  <span class="skill-badge">Oracle DB</span>
+                  <span class="skill-badge">PostgreSQL</span>
+                  <span class="skill-badge">OCI Foundations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">📖</span>
+              <h3>Idiomas</h3>
+            </div>
+            <div class="lang-list">
+              <div class="lang-item">
+                <span>Español</span>
+                <div class="lang-level">
+                  <span class="level-native">Nativo</span>
+                </div>
+              </div>
+              <div class="lang-item">
+                <span>Inglés técnico</span>
+                <div class="lang-level">
+                  <span class="level-intermediate">En fortalecimiento</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">🏅</span>
+              <h3>Certificaciones destacadas</h3>
+            </div>
+            <ul class="cert-list">
+              <li>Oracle Cloud Infrastructure Foundations Associate</li>
+              <li>Java & Spring Framework G9 – ONE (Alura Latam)</li>
+              <li>Desarrollo Personal / Soft Skills G9 – ONE</li>
+              <li>Fundamentos Web Flow – Desarrollo moderno</li>
+            </ul>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">⚡</span>
+              <h3>Metodologías & Herramientas</h3>
+            </div>
+            <div class="tool-pills">
+              <span class="skill-badge">Scrum</span>
+              <span class="skill-badge">Git / GitHub</span>
+              <span class="skill-badge">Azure Boards</span>
+              <span class="skill-badge">Jira</span>
+              <span class="skill-badge">Postman</span>
+              <span class="skill-badge">Visual Studio</span>
+            </div>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon"> 🤖 </span>
+              <h3>Herramientas de IA</h3>
+            </div>
+            <div class="tool-pills">
+              <span class="skill-badge">ChatGPT</span>
+              <span class="skill-badge">Claude</span>
+              <span class="skill-badge">DeepSeek</span>
+              <span class="skill-badge">Dokie AI</span>
+              <span class="skill-badge">Prompt Engineering</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- LADO DERECHO -->
+        <main class="panel-right">
+          <div class="card-modern glow-card">
+            <div class="card-header">
+              <span class="card-icon">✨</span>
+              <h3>Perfil profesional</h3>
+            </div>
+            <p class="profile-summary">
+              Desarrollador Full Stack Junior con fuerte orientación a buenas
+              prácticas y arquitectura orientada a dominios (DDD). Actualmente
+              aportando en <strong>Integral S.A.S.</strong> dentro del área de
+              Mejora Continua TIC, brindando soporte y evolución de aplicaciones
+              misionales. Capacidad para integrar soluciones backend robustas
+              con frontend dinámico. Formación continua en Java, Spring Boot y
+              Oracle Cloud. Comprometido con la automatización y la calidad del
+              software. <br /><br />
+              <strong
+                >✧ Uso activo de herramientas de IA (ChatGPT, Claude, DeepSeek,
+                Dokie AI)</strong
+              >
+              para optimizar flujos de desarrollo, automatizar tareas
+              repetitivas y mejorar la calidad del código.
+            </p>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">💼</span>
+              <h3>Experiencia profesional</h3>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="job-header">
+                    <h4>Analista de Desarrollo Junior</h4>
+                    <span class="company"
+                      >Integral S.A.S. · Mejora Continua TIC</span
+                    >
+                    <span class="date">Sep 2024 – Actualidad</span>
+                  </div>
+                  <ul class="task-list">
+                    <li>
+                      Desarrollo y mantenimiento backend con C#/.NET bajo
+                      principios DDD, asegurando escalabilidad.
+                    </li>
+                    <li>
+                      Construcción de módulos frontend con Angular para
+                      dashboards internos y gestión de datos.
+                    </li>
+                    <li>
+                      Soporte técnico y funcional a aplicativos empresariales,
+                      incluyendo integraciones con Oracle JD Edwards.
+                    </li>
+                    <li>
+                      Participación en procesos de mejora continua,
+                      documentación de APIs y optimización de consultas SQL
+                      Server.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="job-header">
+                    <h4>Lector – Repatidor - Verificador</h4>
+                    <span class="company"
+                      >Inmel Ingeniería · Servicios EPM</span
+                    >
+                    <span class="date">Dic 2023 – Sep 2024</span>
+                  </div>
+                  <ul class="task-list">
+                    <li>
+                      Gestión lectura de medidores, garantizando integridad de
+                      datos para facturación.
+                    </li>
+                    <li>
+                      Distribución eficiente de facturas de servicios EPM,
+                      cumpliendo con tiempos establecidos y estándares de
+                      calidad.
+                    </li>
+                    <li>
+                      Apoyo en procesos administrativos TIC: digitalización de
+                      informes y gestión de incidencias técnicas.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="job-header">
+                    <h4>Lector – Repatidor - Verificador</h4>
+                    <span class="company">Bureau Veritas · Proyectos EPM</span>
+                    <span class="date">Nov 2021 – Dic 2023</span>
+                  </div>
+                  <ul class="task-list">
+                    <li>
+                      Gestión de rutas masivas de lectura de medidores,
+                      garantizando integridad de datos para facturación.
+                    </li>
+                    <li>
+                      Distribución eficiente de facturas de servicios EPM,
+                      cumpliendo con tiempos establecidos y estándares de
+                      calidad.
+                    </li>
+                    <li>
+                      Apoyo en procesos administrativos TIC: digitalización de
+                      informes y gestión de incidencias técnicas.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">🎓</span>
+              <h3>Formación académica</h3>
+            </div>
+            <div class="edu-grid">
+              <div class="edu-entry">
+                <div class="edu-header">
+                  <h4>Ingeniería en Desarrollo de Software</h4>
+                  <span class="edu-percent">83%</span>
+                </div>
+                <p>Institución Universitaria Pascual Bravo · Octavo semestre</p>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 83%"></div>
+                </div>
+              </div>
+
+              <div class="edu-entry">
+                <div class="edu-header">
+                  <h4>Tecnólogo en Desarrollo de Software</h4>
+                  <span class="edu-percent">100%</span>
+                </div>
+                <p>Institución Universitaria Pascual Bravo · Finalizado</p>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <div class="edu-entry">
+                <div class="edu-header">
+                  <h4>Tecnólogo en Electricidad</h4>
+                  <span class="edu-percent">100%</span>
+                </div>
+                <p>Institución Universitaria Pascual Bravo · Titulado</p>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 100%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-modern">
+            <div class="card-header">
+              <span class="card-icon">🛠️</span>
+              <h3>Tech Stack & Herramientas</h3>
+            </div>
+            <div class="tech-wall">
+              <span class="tech-badge">C#</span>
+              <span class="tech-badge">.NET 6/8</span>
+              <span class="tech-badge">Angular 15+</span>
+              <span class="tech-badge">Spring Boot</span>
+              <span class="tech-badge">Entity Framework</span>
+              <span class="tech-badge">SQL Server</span>
+              <span class="tech-badge">Oracle DB</span>
+              <span class="tech-badge">PostgreSQL</span>
+              <span class="tech-badge">Azure Repos</span>
+              <span class="tech-badge">RESTful APIs</span>
+              <span class="tech-badge">Git Flow</span>
+              <span class="tech-badge">Swagger/OpenAPI</span>
+            </div>
+          </div>
+
+          <div class="contact-footer-note">
+            <div class="contact-note-inner">
+              <span
+                >📩 Disponibilidad para proyectos remotos / hibrido en
+                Medellín</span
+              >
+              <span>📎 CV actualizado — 17/05/2026</span>
+            </div>
+          </div>
+        </main>
+      </div>
+
+      <footer class="cv-footer">
+        <p>
+          Esneider Córdoba — Construyendo soluciones inteligentes con código
+          limpio y pasión por la tecnología
+        </p>
+      </footer>
+    </div>
+  </body>
+  <script src="js/main.js"></script>
+</html>
